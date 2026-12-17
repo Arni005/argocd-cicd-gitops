@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: arni005/argocd-cicd-app:latest
+          image: arni005/argocd-cicd-app:d19c9da36997be0412ba16a53418f593f6a451ef
           ports:
             - containerPort: 80
